@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رفيق ما بعد العيادة | Rafiq</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f7f7;--card:#fff;--ink:#12303a;--mut:#4a6670;--pri:#0b7f85;--pri2:#0a5f66;--soft:#d9f0ef;--line:#c5dcdc;--warn:#8a5a00;--warnbg:#fff3d6;--ok:#0b6b3a;--okbg:#dcf3e5;--fs:16px;--tap:46px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1d21;--card:#142a30;--ink:#e6f2f2;--mut:#9fbcc2;--pri:#4fd1c5;--pri2:#7fe3da;--soft:#17383d;--line:#2a4c53;--warn:#ffd27a;--warnbg:#3a2f12;--ok:#7be3a6;--okbg:#10331f}}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;font-size:var(--fs);line-height:1.7;min-height:100%}
+html.big{--fs:21px}html.bigt{--tap:64px}
+html.hc{--bg:#000;--card:#000;--ink:#fff;--mut:#fff;--pri:#ffe600;--pri2:#ffe600;--soft:#000;--line:#fff;--warn:#fff;--warnbg:#000;--ok:#fff;--okbg:#000}
+html.hc .btn.p{color:#000}
+html.calm{--bg:#eef3f1;--pri:#3d7f7f;--soft:#e3eeeb}
+html.nomo *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.kb :focus-visible{outline:5px solid #ff7a00!important;outline-offset:3px}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+a.skip{position:absolute;top:-60px;inset-inline-start:8px;background:var(--pri);color:#fff;padding:8px 14px;border-radius:8px;z-index:50}a.skip:focus{top:8px}
+header.top{background:linear-gradient(135deg,#0a5f66,#0b7f85 60%,#2aa7a0);color:#fff;padding:14px 16px 12px}
+html.hc header.top{background:#000;border-bottom:3px solid #fff}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sp{flex:1}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:1.25em}
+.logo small{display:block;font-weight:400;font-size:.62em;opacity:.9;margin-top:-6px}
+.btn{min-height:var(--tap);padding:8px 16px;border-radius:14px;border:2px solid var(--pri);background:var(--card);color:var(--pri2);font:inherit;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn:hover{background:var(--soft)}
+.btn.p{background:var(--pri);color:#fff}.btn.p:hover{background:var(--pri2)}
+.btn.sm{min-height:40px;padding:4px 12px;font-size:.9em}
+.btn.w{width:100%}
+header .btn{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.7)}
+nav.main{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:var(--card);border-bottom:2px solid var(--line);position:sticky;top:0;z-index:20}
+nav.main button{flex:0 0 auto;min-height:var(--tap);padding:6px 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;white-space:nowrap}
+nav.main button[aria-current=page]{background:var(--pri);color:#fff;border-color:var(--pri);font-weight:700}
+html.hc nav.main button[aria-current=page]{color:#000}
+main{max-width:920px;margin:0 auto;padding:16px 14px 120px}
+h1{font-size:1.55em;margin:6px 0 12px;line-height:1.4}h2{font-size:1.2em;margin:0 0 8px}h3{font-size:1.05em;margin:0 0 4px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px;box-shadow:0 2px 10px rgba(11,127,133,.08)}
+.hero{background:var(--soft);border-color:var(--pri)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.mut{color:var(--mut)}.big-n{font-size:2.3em;font-weight:700;color:var(--pri2);line-height:1}
+.bar{height:16px;border-radius:99px;background:var(--line);overflow:hidden;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--pri),var(--pri) 8px,var(--pri2) 8px,var(--pri2) 16px);transition:width .5s}
+.tag{display:inline-flex;gap:4px;align-items:center;padding:2px 10px;border-radius:99px;font-size:.85em;font-weight:600;border:2px solid var(--line)}
+.tag.done{background:var(--okbg);color:var(--ok);border-color:var(--ok)}.tag.prog{background:var(--warnbg);color:var(--warn);border-color:var(--warn)}
+.note{background:var(--warnbg);color:var(--warn);border:2px dashed var(--warn);border-radius:14px;padding:10px 12px;font-size:.92em}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}.tabs button{min-height:var(--tap);padding:4px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}.tabs button[aria-selected=true]{background:var(--pri);color:#fff;border-color:var(--pri)}
+html.hc .tabs button[aria-selected=true]{color:#000}
+table{width:100%;border-collapse:collapse}th,td{padding:8px;text-align:start;border-bottom:1px solid var(--line)}
+.sw{display:flex;gap:10px;align-items:center;min-height:var(--tap);padding:4px 0}.sw input{width:26px;height:26px;accent-color:var(--pri)}
+.toast{position:fixed;inset-inline:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));background:var(--ok);color:#fff;border-radius:16px;padding:14px 18px;font-weight:600;z-index:60;box-shadow:0 6px 24px rgba(0,0,0,.3);display:none;border:3px solid #fff}
+html.hc .toast{background:#fff;color:#000}
+.toast.on{display:block}
+.demo{position:fixed;inset-inline:0;bottom:0;background:#0a5f66;color:#fff;padding:12px 14px calc(12px + env(safe-area-inset-bottom,0px));z-index:55;border-top:3px solid #7fe3da}
+html.hc .demo{background:#000;border-top-color:#fff}
+.demo .btn{background:#fff;color:#0a5f66;border-color:#fff}
+.ov{position:fixed;inset:0;background:rgba(5,30,35,.75);z-index:80;display:flex;align-items:center;justify-content:center;padding:14px;overflow:auto}
+.ov .card{max-width:560px;width:100%;margin:auto}
+.phrase{font-size:1.4em;min-height:calc(var(--tap) + 14px);flex:1 1 45%}
+.say{font-size:2em;text-align:center;padding:22px;border:4px solid var(--pri);border-radius:24px;background:var(--soft)}
+svg text{font-family:inherit}
+html.simple .card{padding:22px}html.simple h1{font-size:1.9em}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div id="live" class="sr" aria-live="polite" role="status"></div>
+<div id="toast" class="toast" role="alert"></div>
+<div id="root"></div>
+<script>
+(function(){
+var KEY="rafiq-demo-v1";
+function D(){return{tasks:[
+{id:1,t:"استلام الدواء من الصيدلية",d:"خذ وصفتك واستلم أدويتك.",loc:"الصيدلية – الدور الأرضي",when:"اليوم ٢:٠٠ م",ins:"أبرز رقم الزيارة للصيدلاني.",st:"p"},
+{id:2,t:"إجراء التحليل المخبري",d:"سحب عينة دم (صيام ٨ ساعات).",loc:"المختبر – الدور الأول",when:"غداً ٨:٠٠ ص",ins:"لا تأكل ولا تشرب غير الماء قبل التحليل.",st:"p"},
+{id:3,t:"زيارة قسم التثقيف الصحي",d:"جلسة قصيرة عن قياس السكر.",loc:"العيادات الخارجية – الدور الأول",when:"اليوم ٣:٠٠ م",ins:"أحضر جهاز قياس السكر إن وجد.",st:"p"},
+{id:4,t:"مراجعة تعليمات الأدوية",d:"اقرأ جدول الجرعات واسمعه.",loc:"في التطبيق",when:"اليوم",ins:"افتح قسم الأدوية.",st:"p"},
+{id:5,t:"حضور موعد المتابعة",d:"مراجعة نتائج التحليل مع الطبيب.",loc:"عيادة السكري – الدور الأول",when:"٢٠ ديسمبر ١٠:٣٠ ص",ins:"أحضر نتيجة التحليل وأدويتك.",st:"p"}],
+meds:[
+{id:1,n:"ميتفورمين (دواء تجريبي)",dose:"٥٠٠ ملغ، حبة واحدة",fr:"مرتان يومياً مع الأكل",t:"اليوم ٨:٠٠ م",ins:"تؤخذ بعد وجبة العشاء.",simple:"حبة واحدة بعد العشاء.",done:false},
+{id:2,n:"ميتفورمين (دواء تجريبي)",dose:"٥٠٠ ملغ، حبة واحدة",fr:"مرتان يومياً مع الأكل",t:"غداً ٨:٠٠ ص",ins:"تؤخذ بعد وجبة الفطور.",simple:"حبة واحدة بعد الفطور.",done:false},
+{id:3,n:"جليكلازيد (دواء تجريبي)",dose:"٣٠ ملغ، حبة واحدة",fr:"مرة صباحاً",t:"غداً ٨:٠٠ ص",ins:"تؤخذ مع وجبة الفطور.",simple:"حبة واحدة مع الفطور.",done:false}],
+appts:[
+{id:1,k:"موعد",t:"موعد المتابعة – عيادة السكري",when:"٢٠ ديسمبر ٢٠٢٦ – ١٠:٣٠ ص",ins:"أحضر نتيجة التحليل.",ack:false},
+{id:2,k:"مختبر",t:"تذكير التحليل المخبري",when:"غداً ٨:٠٠ ص",ins:"صيام ٨ ساعات.",ack:false},
+{id:3,k:"دواء",t:"تذكير جرعة المساء",when:"اليوم ٨:٠٠ م",ins:"بعد العشاء.",ack:false}],
+share:{plan:true,meds:true,appts:true,labs:false},fam:false,set:{vis:1},ob:false}}
+var S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S||!S.tasks)S=D();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+var V="home",staff=false,place="pharm",sSel=null,tab="today",demo=-1,say=null,obOpen=!S.ob,test=false;
+var $=function(s){return document.querySelector(s)};
+var ST={p:["⏳","قيد الانتظار",""],g:["▶","قيد التنفيذ","prog"],d:["✔","مكتمل","done"]};
+var SETS=[["بصري",[["big","نص كبير"],["hc","تباين عالٍ"],["sr","وصف إضافي لقارئ الشاشة"],["tts","زر «استمع» للتعليمات"]]],
+["سمعي",[["vis","إشعارات مرئية"],["vib","اهتزاز مع الإشعارات"]]],
+["حركي",[["bigt","أزرار كبيرة جداً"],["kb","إبراز قوي للتركيز (لوحة المفاتيح)"]]],
+["معرفي",[["simple","الوضع المبسط"]]],
+["تواصل",[["comm","لوحة عبارات جاهزة بدون كلام"]]],
+["حسي",[["nomo","تقليل الحركة"],["calm","ألوان هادئة"]]]];
+var PL={
+reception:{n:"الاستقبال",f:"الدور الأرضي",x:10,y:10,w:80,h:45,st:["ادخل من البوابة الرئيسية.","الاستقبال أمامك مباشرة."],alt:"المدخل الرئيسي بدون درج ومزوّد بمنحدر.",el:"لا حاجة لمصعد."},
+pharm:{n:"الصيدلية",f:"الدور الأرضي",x:110,y:10,w:80,h:45,st:["من الاستقبال انعطف يميناً.","امشِ في الممر نحو ٢٠ متراً.","الصيدلية على يمينك."],alt:"المسار كله على مستوى واحد بدون درج.",el:"لا حاجة لمصعد."},
+lab:{n:"المختبر",f:"الدور الأول",x:210,y:10,w:80,h:45,st:["من الصيدلية امشِ إلى المصعد A.","اصعد إلى الدور الأول.","انعطف يساراً، المختبر في نهاية الممر."],alt:"استخدم المصعد A بدلاً من الدرج.",el:"المصعد A بجوار الصيدلية."},
+clin:{n:"العيادات الخارجية",f:"الدور الأول",x:10,y:65,w:130,h:45,st:["اصعد بالمصعد A إلى الدور الأول.","انعطف يميناً.","العيادات على جانبي الممر."],alt:"استخدم المصعد A. لا يوجد درج مطلوب.",el:"المصعد A."},
+img:{n:"الأشعة",f:"الدور الثاني",x:160,y:65,w:130,h:45,st:["اصعد بالمصعد B إلى الدور الثاني.","الأشعة أمامك مباشرة."],alt:"المصعد B بجوار العيادات.",el:"المصعد B."}};
+var PAT=[["أحمد الراشد",100,5,"تمت","جميعها تمت"],["نورة القحطاني",60,2,"قريب","متأخرة جرعة"],["خالد العتيبي",20,4,"قريب","في الموعد"]];
+function pct(){var d=S.tasks.filter(function(t){return t.st=="d"}).length;return Math.round(d/S.tasks.length*100)}
+function done(){return S.tasks.filter(function(t){return t.st=="d"}).length}
+function nextT(){return S.tasks.filter(function(t){return t.st!="d"})[0]}
+function nextM(){return S.meds.filter(function(m){return!m.done})[0]}
+function tag(s){var a=ST[s];return '<span class="tag '+a[2]+'"><span aria-hidden="true">'+a[0]+'</span>'+a[1]+'</span>'}
+function bar(p){return '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+p+'" aria-label="نسبة إنجاز الخطة"><i style="width:'+p+'%"></i></div>'}
+function sr(t){return S.set.sr?'<span class="sr">'+t+'</span>':''}
+function spk(t){return S.set.tts?'<button class="btn sm" data-a="spk" data-t="'+t+'" data-k="spk'+t.length+'"><span aria-hidden="true">🔊</span> استمع</button>':''}
+function toast(m){
+ var t=$("#toast");$("#live").textContent=m;
+ if(S.set.vis!==0){t.textContent="✔ "+m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove("on")},3800)}
+ if(S.set.vib&&navigator.vibrate){try{navigator.vibrate([120,60,120])}catch(e){}}}
+function applyCls(){var h=document.documentElement;["big","hc","bigt","kb","simple","nomo","calm"].forEach(function(k){h.classList.toggle(k,!!S.set[k])})}
+var NAV=[["home","الرئيسية","🏠"],["plan","الخطة","📋"],["tasks","المهام","✅"],["nav","الخريطة","🧭"],["meds","الأدوية","💊"],["appts","المواعيد","📅"],["fam","العائلة","👪"],["acc","إمكانية الوصول","♿"]];
+function vHome(){var n=nextT(),m=nextM(),p=pct();
+ var h='<h1>أهلاً بك يا فاطمة 👋</h1><div class="card hero"><p style="font-size:1.15em;margin:0"><strong>مرحباً بك في رفيق، نحن هنا لمساعدتك على إكمال خطواتك بعد الزيارة.</strong></p></div>';
+ if(S.set.comm)h+='<div class="card"><h2>عبارات جاهزة</h2><div class="row">'+["أحتاج مساعدة","أين الصيدلية؟","أحتاج مترجم إشارة","أريد الجلوس","شكراً"].map(function(x,i){return '<button class="btn phrase" data-a="say" data-i="'+i+'" data-k="say'+i+'">'+x+'</button>'}).join("")+'</div>'+(say?'<div class="say" role="status" style="margin-top:12px">'+say+'</div>':'')+'</div>';
+ if(S.set.simple){
+  h+='<div class="card"><h2>الخطوة التالية</h2>'+(n?'<p style="font-size:1.5em;margin:6px 0"><strong>'+n.t+'</strong></p><p>'+n.d+'</p><p>📍 '+n.loc+'</p><button class="btn p w" data-a="adv" data-i="'+n.id+'" data-k="adv'+n.id+'">'+(n.st=="p"?"ابدأ هذه الخطوة":"أنهيت هذه الخطوة")+'</button> '+spk(n.t+". "+n.d):'<p style="font-size:1.5em">🎉 أنهيت كل الخطوات. أحسنت!</p>')+'</div>';return h}
+ h+='<div class="grid"><div class="card"><h2>إنجاز خطتك</h2><div class="big-n">'+p+'%</div>'+bar(p)+'<p class="mut">تمت '+done()+' من '+S.tasks.length+' • المتبقي '+(S.tasks.length-done())+'</p></div>';
+ h+='<div class="card"><h2>خطوتك التالية</h2>'+(n?'<strong>'+n.t+'</strong><p class="mut">📍 '+n.loc+' • '+n.when+'</p><button class="btn p" data-a="go" data-i="tasks" data-k="g1">افتح المهام</button>':'<p>🎉 أنهيت كل الخطوات.</p>')+'</div>';
+ h+='<div class="card"><h2>الجرعة القادمة</h2>'+(m?'<strong>'+m.n+'</strong><p class="mut">'+m.dose+' • '+m.t+'</p><button class="btn" data-a="go" data-i="meds" data-k="g2">افتح الأدوية</button>':'<p>لا جرعات متبقية.</p>')+'</div>';
+ h+='<div class="card"><h2>الموعد القادم</h2><strong>'+S.appts[0].t+'</strong><p class="mut">'+S.appts[0].when+'</p><button class="btn" data-a="go" data-i="appts" data-k="g3">المواعيد</button></div></div>';
+ h+='<div class="card"><h2>ملخص الزيارة</h2><p class="mut">عيادة السكري – ٥ ديسمبر ٢٠٢٦ – د. ليلى المنصور (بيانات تجريبية)</p><p>راجعت الطبيبة مستوى السكر، وأعطتك أدوية وتحليلاً مخبرياً وموعد متابعة.</p><button class="btn" data-a="go" data-i="acc" data-k="g4">♿ إعدادات إمكانية الوصول</button></div>';
+ return h}
+function vPlan(){return '<h1>خطة ما بعد الزيارة</h1><div class="card"><h2>عيادة السكري</h2><p class="mut">تاريخ الزيارة: ٥ ديسمبر ٢٠٢٦ • الطبيبة: د. ليلى المنصور</p><p><strong>سبب الزيارة (بيانات تجريبية):</strong> متابعة داء السكري من النوع الثاني.</p></div>'+
+ '<div class="card"><h2>تعليمات الطبيبة</h2><table><thead><tr><th>التعليمات الأصلية</th><th>بلغة مبسطة</th></tr></thead><tbody><tr><td>صرف ميتفورمين ٥٠٠ ملغ BID وجليكلازيد ٣٠ ملغ OD</td><td>ميتفورمين مرتين يومياً مع الأكل، وجليكلازيد مرة صباحاً.</td></tr><tr><td>HbA1c وFBS صائم</td><td>تحليل دم بعد صيام ٨ ساعات.</td></tr><tr><td>متابعة بعد أسبوعين</td><td>موعدك ٢٠ ديسمبر.</td></tr></tbody></table>'+spk("خذ الدواء كما هو مكتوب، وأجرِ التحليل صائماً، وراجع الطبيبة في العشرين من ديسمبر.")+'</div>'+
+ '<div class="card"><h2>الإجراءات</h2><p>• تثقيف صحي عن قياس السكر (جلسة قصيرة).</p></div><p class="note">هذه بيانات تجريبية. المحتوى المنسوب للطبيبة هو التعليمات الأصلية؛ والعمود المبسّط شرح تثقيفي فقط ولا يغيّر الوصفة.</p>'}
+function vTasks(){var L=S.tasks;if(S.set.simple){var n=nextT();L=n?[n]:[]}
+ var f=tab=="done"?L.filter(function(t){return t.st=="d"}):tab=="todo"?L.filter(function(t){return t.st!="d"}):L;
+ var h='<h1>مهامي بعد الزيارة</h1><div class="card"><div class="row"><strong>الإنجاز '+pct()+'%</strong><span class="mut">تمت '+done()+' • المتبقي '+(S.tasks.length-done())+'</span></div>'+bar(pct())+'</div>';
+ if(!S.set.simple)h+='<div class="tabs" role="tablist">'+[["today","الكل"],["todo","المتبقية"],["done","المكتملة"]].map(function(x){return '<button role="tab" aria-selected="'+(tab==x[0]||(tab=="today"&&x[0]=="today"))+'" data-a="tab" data-i="'+x[0]+'" data-k="tb'+x[0]+'">'+x[1]+'</button>'}).join("")+'</div>';
+ if(!f.length)h+='<div class="card">لا توجد مهام هنا. '+(tab=="done"?"أكمل مهمة لتظهر هنا.":"أحسنت، أنهيت كل شيء 🎉")+'</div>';
+ f.forEach(function(t){h+='<article class="card"><div class="row"><h2 class="sp">'+t.t+'</h2>'+tag(t.st)+'</div><p>'+t.d+'</p>'+(S.set.simple?'':'<p class="mut">📍 '+t.loc+' • 🕒 '+t.when+'</p><p class="mut">ℹ '+t.ins+'</p>')+'<div class="row">'+
+  (t.st=="p"?'<button class="btn" data-a="adv" data-i="'+t.id+'" data-k="a'+t.id+'">▶ ابدأ</button>':'')+
+  (t.st!="d"?'<button class="btn p" data-a="fin" data-i="'+t.id+'" data-k="f'+t.id+'">✔ أكملت</button>':'<button class="btn" data-a="undo" data-i="'+t.id+'" data-k="u'+t.id+'">↩ إعادة فتح</button>')+
+  (t.loc.indexOf("الصيدلية")>-1?'<button class="btn" data-a="to" data-i="pharm" data-k="n'+t.id+'">🧭 الاتجاهات</button>':t.loc.indexOf("المختبر")>-1?'<button class="btn" data-a="to" data-i="lab" data-k="n'+t.id+'">🧭 الاتجاهات</button>':'')+'</div></article>'});
+ return h}
+function vNav(){var p=PL[place],h='<h1>الإرشاد داخل المستشفى</h1><p class="note">خريطة تجريبية مُحاكاة. لا يوجد تتبع GPS ولا ربط بنظام مستشفى حقيقي.</p><div class="tabs" style="margin-top:12px" role="group" aria-label="الوجهات">';
+ Object.keys(PL).forEach(function(k){h+='<button aria-pressed="'+(k==place)+'" aria-selected="'+(k==place)+'" data-a="to" data-i="'+k+'" data-k="p'+k+'">'+PL[k].n+'</button>'});
+ h+='</div><div class="card"><svg viewBox="0 0 300 120" width="100%" role="img" aria-label="مخطط مبسط: '+p.n+' في '+p.f+'">';
+ Object.keys(PL).forEach(function(k){var q=PL[k],on=k==place;h+='<rect x="'+q.x+'" y="'+q.y+'" width="'+q.w+'" height="'+q.h+'" rx="8" fill="'+(on?'var(--pri)':'var(--soft)')+'" stroke="var(--pri)" stroke-width="'+(on?4:1.5)+'" '+(on?'':'stroke-dasharray="4 3"')+'/><text x="'+(q.x+q.w/2)+'" y="'+(q.y+22)+'" text-anchor="middle" font-size="12" font-weight="700" fill="'+(on?'#fff':'var(--ink)')+'">'+q.n+'</text><text x="'+(q.x+q.w/2)+'" y="'+(q.y+38)+'" text-anchor="middle" font-size="9" fill="'+(on?'#fff':'var(--mut)')+'">'+q.f+(on?' ★':'')+'</text>'});
+ h+='</svg></div><div class="card"><h2>'+p.n+' – '+p.f+'</h2><ol>'+p.st.map(function(s){return '<li>'+s+'</li>'}).join("")+'</ol><p>♿ <strong>بدون درج:</strong> '+p.alt+'</p><p>🛗 '+p.el+' • 🚪 مدخل ميسّر عند البوابة الرئيسية.</p>'+spk(p.st.join(" "))+'</div>';return h}
+function vMeds(){var h='<h1>أدويتي</h1><p class="note">أدوية بيانات تجريبية. لا تغيّر الجرعة أو توقف دواءً دون استشارة الطبيب.</p><div style="height:12px"></div>';
+ S.meds.forEach(function(m){h+='<article class="card"><div class="row"><h2 class="sp">'+m.n+'</h2>'+tag(m.done?"d":"p").replace("قيد الانتظار","جرعة قادمة").replace("مكتمل","تم أخذها")+'</div><p>'+m.dose+' • '+m.fr+'</p><p class="mut">الجرعة: '+m.t+'</p><p>'+(S.set.simple?m.simple:m.ins)+'</p><div class="row"><button class="btn '+(m.done?'':'p')+'" data-a="med" data-i="'+m.id+'" data-k="m'+m.id+'">'+(m.done?"↩ تراجع":"✔ تم أخذ الجرعة")+'</button>'+spk(m.n+". "+m.dose+". "+m.simple)+'</div></article>'});return h}
+function vAppts(){var h='<h1>المواعيد والتذكيرات</h1><p class="note">الإشعارات هنا محاكاة داخل التطبيق.</p><div style="height:12px"></div>';
+ S.appts.forEach(function(a){h+='<article class="card"><div class="row"><h2 class="sp">'+a.t+'</h2><span class="tag '+(a.ack?'done':'prog')+'">'+(a.ack?'✔ تم الاطلاع':'🔔 جديد')+'</span></div><p class="mut">'+a.k+' • 🕒 '+a.when+'</p><p>'+a.ins+'</p><div class="row"><button class="btn '+(a.ack?'':'p')+'" data-a="ack" data-i="'+a.id+'" data-k="k'+a.id+'">'+(a.ack?"↩ إلغاء الاطلاع":"✔ اطلعت")+'</button><button class="btn" data-a="sim" data-i="'+a.id+'" data-k="s'+a.id+'">🔔 جرّب الإشعار</button></div></article>'});return h}
+function vFam(){var sh=S.share,h='<h1>رفيق العائلة</h1><div class="card"><h2>اختر ما تشاركه</h2>';
+ [["plan","خطة الزيارة"],["meds","الأدوية"],["appts","المواعيد"],["labs","نتائج التحاليل"]].forEach(function(x){h+='<label class="sw"><input type="checkbox" data-sh="'+x[0]+'" '+(sh[x[0]]?'checked':'')+'> '+x[1]+'</label>'});
+ h+='<p class="note">موافقتك مطلوبة: لن تُشارَك أي بيانات إلا ما تختاره، ويمكنك الإيقاف في أي وقت. هذه محاكاة ولا تُرسل أي بيانات فعلية.</p><div style="height:10px"></div><button class="btn p w" data-a="fam" data-k="fam">'+(S.fam?"⏹ إيقاف المشاركة":"👪 شارك مع سارة (ابنة – محاكاة)")+'</button></div>';
+ h+='<div class="card"><h2>حالة الرفيق</h2><p>'+(S.fam?'✔ سارة تتابع: '+["plan","meds","appts","labs"].filter(function(k){return sh[k]}).map(function(k){return {plan:"الخطة",meds:"الأدوية",appts:"المواعيد",labs:"التحاليل"}[k]}).join("، ")+' • إنجاز الخطة '+pct()+'%':'لا توجد مشاركة نشطة.')+'</p></div>';return h}
+function vAcc(){var h='<h1>إمكانية الوصول</h1><p>فعّل أكثر من خيار معاً. لا نطلب منك ذكر أي تشخيص.</p>';
+ SETS.forEach(function(g){h+='<fieldset class="card" style="margin-inline:0"><legend><strong>'+g[0]+'</strong></legend>'+g[1].map(function(o){return '<label class="sw"><input type="checkbox" data-k="s_'+o[0]+'" data-s="'+o[0]+'" '+(S.set[o[0]]?'checked':'')+'> '+o[1]+'</label>'}).join("")+'</fieldset>'});
+ h+='<div class="card"><h2>وضع اختبار الحكّام</h2><p class="mut">يفعّل 7 اختبارات: نص كبير، تباين عالٍ، قارئ شاشة، واجهة مبسطة، حركة أقل، إشعارات مرئية، لوحة مفاتيح (اضغط Tab).</p><div class="row"><button class="btn p" data-a="test" data-k="te">'+(test?"إيقاف الاختبار":"تفعيل كل الاختبارات")+'</button><button class="btn" data-a="ob" data-k="ob">🔁 إعادة اختيار الإعداد الأولي</button></div></div>';
+ h+='<div class="card"><h2>حالة الميزات</h2><details open><summary><strong>✔ مُنفّذة</strong></summary><p>المهام والتقدّم والحفظ المحلي، الإعدادات المتعددة، الوضع المبسط، العبارات الجاهزة، إشعارات مرئية واهتزاز (إن دعمه الجهاز)، لوحة الموظفين، إعادة ضبط العرض.</p></details><details><summary><strong>🎭 مُحاكاة</strong></summary><p>الخرائط، الإشعارات، مشاركة العائلة، بيانات المرضى والأدوية، قراءة صوتية بصوت المتصفح.</p></details><details><summary><strong>🔮 مستقبلية (تحتاج ربطاً خارجياً)</strong></summary><p>سجلات المستشفى الإلكترونية، نظام المواعيد، إشعارات فورية، تحديد المواقع الداخلية، حسابات عائلية آمنة، مكتبة فيديو للغة الإشارة السعودية، تسجيل دخول آمن للموظفين.</p></details><p class="note">لم يخضع التطبيق لاعتماد إمكانية وصول رسمي أو اختبار مع مستخدمين بعد.</p></div>';return h}
+function vStaff(){var h='<h1>لوحة الفريق الصحي</h1><p class="note">واجهة تجريبية، وليست سجلاً طبياً إلكترونياً حقيقياً.</p><div style="height:12px"></div>';
+ var rows=[["فاطمة الحربي (المريضة التجريبية)",pct(),done(),S.tasks.length-done(),S.appts[0].ack?"تم الاطلاع":"قريب",S.meds.every(function(m){return m.done})?"جميعها تمت":"جرعات قادمة"]].concat(PAT.map(function(p){return [p[0],p[1],Math.round(p[1]/20),5-Math.round(p[1]/20),p[3],p[4]]}));
+ if(sSel!==null){var r=rows[sSel];return h+'<div class="card"><h2>'+r[0]+'</h2><div class="big-n">'+r[1]+'%</div>'+bar(r[1])+'<p>مهام مكتملة: '+r[2]+' • معلّقة: '+r[3]+'</p><p>الأدوية: '+r[5]+' • المتابعة: '+r[4]+'</p>'+(sSel==0?S.tasks.map(function(t){return '<p>'+tag(t.st)+' '+t.t+'</p>'}).join(""):'')+'<button class="btn" data-a="sel" data-i="-1" data-k="bk">← رجوع للقائمة</button></div>'}
+ h+='<div class="grid"><div class="card"><div class="big-n">'+rows.length+'</div>مرضى تجريبيون</div><div class="card"><div class="big-n">'+Math.round(rows.reduce(function(a,r){return a+r[1]},0)/rows.length)+'%</div>متوسط الإنجاز</div></div><div class="card" style="overflow-x:auto"><table><caption class="sr">قائمة المرضى</caption><thead><tr><th>المريض</th><th>الإنجاز</th><th>تمت</th><th>معلّقة</th><th>الأدوية</th><th>المتابعة</th><th></th></tr></thead><tbody>';
+ rows.forEach(function(r,i){h+='<tr><td>'+r[0]+'</td><td>'+r[1]+'%</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td>'+r[5]+'</td><td>'+r[4]+'</td><td><button class="btn sm" data-a="sel" data-i="'+i+'" data-k="pt'+i+'">فتح الملف</button></td></tr>'});
+ return h+'</tbody></table></div>'}
+var DEMO=[["home","١/٨ لوحة المريض: تعرض الخطوة التالية والإنجاز."],["plan","٢/٨ خطة الزيارة: تعليمات الطبيبة وشرحها المبسط."],["tasks","٣/٨ قائمة المهام التفاعلية."],["tasks","٤/٨ أكملنا مهمة والنسبة تتحدّث تلقائياً."],["nav","٥/٨ الاتجاهات إلى الصيدلية، مع مسار بدون درج."],["meds","٦/٨ الأدوية: الجرعة القادمة وتعليماتها."],["acc","٧/٨ فعّلنا النص الكبير والتباين معاً."],["staff","٨/٨ لوحة الفريق ترى تقدّم المريض مباشرة."]];
+function vOb(){var o=[["visual","دعم بصري"],["hear","دعم سمعي"],["motor","إمكانية حركية"],["cog","واجهة مبسطة"],["comm","دعم التواصل"],["sens","واجهة مريحة حسياً"],["std","واجهة قياسية"],["cust","سأخصص إعداداتي"]];
+ return '<div class="ov"><div class="card" role="dialog" aria-modal="true" aria-labelledby="obt"><h2 id="obt">كيف تفضّل استخدام رفيق؟</h2><p class="mut">اختر ما يناسبك، يمكنك اختيار أكثر من واحد وتغييره لاحقاً. لا نسأل عن أي تشخيص.</p>'+o.map(function(x){return '<label class="sw"><input type="checkbox" data-ob="'+x[0]+'"> '+x[1]+'</label>'}).join("")+'<div style="height:10px"></div><button class="btn p w" data-a="obok" data-k="ok">ابدأ</button></div></div>'}
+function render(){
+ applyCls();var h='<header class="top"><div class="row"><div class="logo"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M20 30s-9-5.6-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.400-9 12-9 12z" fill="#0b7f85"/></svg><div>رفيق<small>Rafiq – Post-Clinic Companion</small></div></div><span class="sp"></span>'+
+ '<button class="btn sm" data-a="who" data-k="who">'+(staff?"👤 واجهة المريض":"🩺 واجهة الفريق")+'</button><button class="btn sm" data-a="demo" data-k="dm">▶ العرض التجريبي</button><button class="btn sm" data-a="reset" data-k="rs">↺ إعادة ضبط</button></div></header>';
+ var view;
+ if(staff)view=vStaff();else{
+  var items=S.set.simple?NAV.filter(function(n){return["home","tasks","meds","acc"].indexOf(n[0])>-1}):NAV;
+  h+='<nav class="main" aria-label="التنقل الرئيسي">'+items.map(function(n){return '<button data-a="go" data-i="'+n[0]+'" data-k="nv'+n[0]+'" '+(V==n[0]?'aria-current="page"':'')+'><span aria-hidden="true">'+n[2]+'</span> '+n[1]+'</button>'}).join("")+'</nav>';
+  view={home:vHome,plan:vPlan,tasks:vTasks,nav:vNav,meds:vMeds,appts:vAppts,fam:vFam,acc:vAcc}[V]()}
+ h+='<main id="main" tabindex="-1">'+view+'<p class="mut" style="font-size:.85em;margin-top:24px">نموذج أولي للهاكاثون: بيانات تجريبية فقط، وغير مرتبط بأي مستشفى أو نظام طبي حقيقي.</p></main>';
+ if(demo>=0)h+='<div class="demo" role="region" aria-label="العرض التجريبي"><div class="row"><span class="sp">'+DEMO[demo][1]+'</span><button class="btn sm" data-a="dn" data-k="dn">'+(demo<7?"التالي ←":"إنهاء")+'</button><button class="btn sm" data-a="dx" data-k="dx">خروج</button></div></div>';
+ if(obOpen)h+=vOb();
+ var ak=document.activeElement&&document.activeElement.getAttribute&&document.activeElement.getAttribute("data-k");
+ $("#root").innerHTML=h;save();
+ if(render.f){var m=$("#main");if(m)m.focus();window.scrollTo(0,0);render.f=false}
+ else if(ak){var e=$('[data-k="'+ak+'"]');if(e)e.focus()}}
+function go(v){V=v;staff=false;render.f=true}
+function fin(id){var t=S.tasks.filter(function(x){return x.id==id})[0];t.st="d";toast("أحسنت! تم إنجاز: "+t.t+" — الإنجاز الآن "+pct()+"%")}
+function stepDemo(){var d=DEMO[demo];if(d[0]=="staff"){staff=true}else{staff=false;V=d[0]}
+ if(demo==3){var n=nextT();if(n)fin(n.id)}if(demo==4)place="pharm";if(demo==6){S.set.big=1;S.set.hc=1}render.f=true}
+document.addEventListener("click",function(ev){var b=ev.target.closest("[data-a]");if(!b)return;var a=b.dataset.a,i=b.dataset.i;
+ if(a=="go")go(i);
+ else if(a=="tab")tab=i;
+ else if(a=="adv"){var t=S.tasks.filter(function(x){return x.id==i})[0];if(t.st=="p"){t.st="g";toast("بدأت: "+t.t)}else fin(i)}
+ else if(a=="fin")fin(i);
+ else if(a=="undo"){S.tasks.filter(function(x){return x.id==i})[0].st="p";toast("أُعيد فتح المهمة")}
+ else if(a=="to"){place=i;V="nav";staff=false;render.f=true}
+ else if(a=="med"){var m=S.meds.filter(function(x){return x.id==i})[0];m.done=!m.done;toast(m.done?"سُجّلت الجرعة":"تم التراجع عن التسجيل")}
+ else if(a=="ack"){var q=S.appts.filter(function(x){return x.id==i})[0];q.ack=!q.ack;toast(q.ack?"تم الاطلاع على التذكير":"أُلغي الاطلاع")}
+ else if(a=="sim"){toast("تذكير تجريبي: "+S.appts.filter(function(x){return x.id==i})[0].t)}
+ else if(a=="fam"){S.fam=!S.fam;toast(S.fam?"تمت المشاركة (محاكاة) – لم تُرسل بيانات فعلية":"أُوقفت المشاركة")}
+ else if(a=="say"){say=["أحتاج مساعدة","أين الصيدلية؟","أحتاج مترجم إشارة","أريد الجلوس","شكراً"][i]}
+ else if(a=="spk"){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(b.dataset.t);u.lang="ar-SA";speechSynthesis.speak(u)}catch(e){toast("القراءة الصوتية غير مدعومة في هذا المتصفح")}return}
+ else if(a=="who"){staff=!staff;sSel=null;render.f=true}
+ else if(a=="sel"){sSel=+i<0?null:+i}
+ else if(a=="reset"){var keep=S.set,ob=S.ob;S=D();S.set=keep;S.ob=ob;V="home";staff=false;tab="today";say=null;demo=-1;toast("أُعيد ضبط العرض إلى الوضع الأصلي")}
+ else if(a=="demo"){demo=0;stepDemo()}
+ else if(a=="dn"){if(demo<7){demo++;stepDemo()}else demo=-1}
+ else if(a=="dx"){demo=-1}
+ else if(a=="test"){test=!test;["big","hc","simple","nomo","kb","sr"].forEach(function(k){S.set[k]=test?1:0});S.set.vis=1;toast(test?"فُعّلت اختبارات إمكانية الوصول":"أُوقفت الاختبارات")}
+ else if(a=="ob"){obOpen=true}
+ else if(a=="obok"){var M={visual:["big","hc","tts"],hear:["vis","vib"],motor:["bigt","kb"],cog:["simple"],comm:["comm"],sens:["nomo","calm"]},ch=document.querySelectorAll("[data-ob]:checked"),goAcc=false;
+  Array.prototype.forEach.call(ch,function(c){var k=c.dataset.ob;if(k=="cust")goAcc=true;(M[k]||[]).forEach(function(s){S.set[s]=1})});S.ob=true;obOpen=false;if(goAcc)go("acc");toast("حُفظت تفضيلاتك ويمكنك تغييرها من إمكانية الوصول")}
+ render()});
+document.addEventListener("change",function(ev){var t=ev.target;
+ if(t.dataset.s){S.set[t.dataset.s]=t.checked?1:0;render()}
+ else if(t.dataset.sh){S.share[t.dataset.sh]=t.checked;save()}});
+render();
+})();
+</script>
+</body>
+</html>
